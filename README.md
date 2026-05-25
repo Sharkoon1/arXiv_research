@@ -2,6 +2,7 @@
 
 A personal AI research briefing app. Collects the latest AI/ML papers and news via Azure AI Foundry agents, generates a summarized briefing, and presents everything in a clean mobile interface.
 
+
 ## Architecture
 
 ```
