@@ -1,7 +1,15 @@
 # AI Research
 
-A personal AI research briefing app. Collects the latest AI/ML papers and news via Azure AI Foundry agents, generates a summarized briefing, and presents everything in a clean mobile interface.
+A personal AI research briefing app. Collects the latest AI/ML papers by categories and news via Azure AI Foundry agents, generates a summarized briefing, and presents everything in a clean mobile interface.
 
+
+<img width="1170" height="2397" alt="image" src="https://github.com/user-attachments/assets/769d2ef6-5e39-4e34-9a4a-097489fde190" />
+<img width="1170" height="2367" alt="image" src="https://github.com/user-attachments/assets/f1abf008-90ba-4c03-8031-abb5ffe59aec" />
+<img width="1170" height="2367" alt="image" src="https://github.com/user-attachments/assets/2865994e-ab1c-4717-89a9-4cecf96f9c80" />
+
+# Agent Setup
+
+<img width="1452" height="642" alt="Bildschirmfoto 2026-05-25 um 07 32 21" src="https://github.com/user-attachments/assets/29e6a75a-907a-4183-a0d7-68ec3662a96d" />
 
 ## Architecture
 
