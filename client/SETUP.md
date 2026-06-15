@@ -15,10 +15,10 @@ Verify: `flutter doctor`
 ## 2. Bootstrap the project
 
 ```bash
-cd /Users/mircoboddecker/Documents/Claude/arxiv_research
+cd /path/to/arxiv_research
 
 # Generate platform files (ios, macos, android)
-flutter create . --org com.mirco
+flutter create . --org com.example
 
 # Install dependencies
 flutter pub get
